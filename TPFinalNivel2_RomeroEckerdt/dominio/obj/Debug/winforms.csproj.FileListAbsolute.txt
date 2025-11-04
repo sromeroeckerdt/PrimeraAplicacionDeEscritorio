@@ -1,0 +1,17 @@
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\dominio.exe.config
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\dominio.exe
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\dominio.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\dominio1.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\negocio.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\dominio1.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\bin\Debug\negocio.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\winforms.csproj.AssemblyReference.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\dominio.Properties.Resources.resources
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\winforms.csproj.GenerateResource.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\winforms.csproj.CoreCompileInputs.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\winforms.csproj.Up2Date
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\dominio.exe
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\dominio.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\winforms.Catalogo.resources
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\dominio.FormularioManipulacionArticulo.resources
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio\obj\Debug\dominio.DetalleDeArticulo.resources

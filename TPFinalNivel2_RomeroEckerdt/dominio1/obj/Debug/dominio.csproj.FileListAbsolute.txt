@@ -1,0 +1,6 @@
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio1\bin\Debug\dominio1.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio1\bin\Debug\dominio1.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio1\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio1\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio1\obj\Debug\dominio1.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\dominio1\obj\Debug\dominio1.pdb

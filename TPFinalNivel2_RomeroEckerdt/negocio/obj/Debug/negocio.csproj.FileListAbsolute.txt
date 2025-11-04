@@ -1,0 +1,9 @@
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\bin\Debug\negocio.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\bin\Debug\negocio.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\obj\Debug\negocio.csproj.AssemblyReference.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\obj\Debug\negocio.csproj.CoreCompileInputs.cache
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\obj\Debug\negocio.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\obj\Debug\negocio.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\bin\Debug\dominio1.dll
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\bin\Debug\dominio1.pdb
+C:\Users\Educacion\Documents\CURSOS\C# Nivel 2\Practicas\TPFinalNivel2_RomeroEckerdt\negocio\obj\Debug\negocio.csproj.Up2Date

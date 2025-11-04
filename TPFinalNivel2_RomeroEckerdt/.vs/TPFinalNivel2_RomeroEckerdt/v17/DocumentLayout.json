@@ -1,0 +1,310 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|c:\\users\\educacion\\documents\\cursos\\c# nivel 2\\practicas\\tpfinalnivel2_romeroeckerdt\\negocio\\articulonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|solutionrelative:negocio\\articulonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\manipulacionarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\manipulacionarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\detalledearticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\detalledearticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\accesoadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|solutionrelative:negocio\\accesoadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\manipulacionarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\manipulacionarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\catalogo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\catalogo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\detalledearticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\detalledearticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\manipulacionarticulo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\manipulacionarticulo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\marcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|solutionrelative:negocio\\marcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E90572E-FC3A-4F02-84E7-67A744EEBD5D}|dominio1\\dominio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E90572E-FC3A-4F02-84E7-67A744EEBD5D}|dominio1\\dominio.csproj|solutionrelative:dominio1\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\categorianegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E43DCEC-BC43-415B-8E94-C4EB66E03E4B}|negocio\\negocio.csproj|solutionrelative:negocio\\categorianegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E90572E-FC3A-4F02-84E7-67A744EEBD5D}|dominio1\\dominio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E90572E-FC3A-4F02-84E7-67A744EEBD5D}|dominio1\\dominio.csproj|solutionrelative:dominio1\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\winforms.csproj|solutionrelative:dominio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\dominio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44E70297-9AB2-4807-AF27-45A2C185D1A9}|dominio\\dominio.csproj|solutionrelative:dominio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E90572E-FC3A-4F02-84E7-67A744EEBD5D}|dominio1\\dominio.csproj|C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E90572E-FC3A-4F02-84E7-67A744EEBD5D}|dominio1\\dominio.csproj|solutionrelative:dominio1\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 234,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\App.config",
+              "RelativeDocumentMoniker": "dominio\\App.config",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\App.config",
+              "RelativeToolTip": "dominio\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-25T04:35:26.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DetalleDeArticulo.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\DetalleDeArticulo.cs",
+              "RelativeDocumentMoniker": "dominio\\DetalleDeArticulo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\DetalleDeArticulo.cs",
+              "RelativeToolTip": "dominio\\DetalleDeArticulo.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwCAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:37:38.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetalleDeArticulo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\DetalleDeArticulo.cs",
+              "RelativeDocumentMoniker": "dominio\\DetalleDeArticulo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\DetalleDeArticulo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "dominio\\DetalleDeArticulo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:11:54.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriaNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\CategoriaNegocio.cs",
+              "RelativeDocumentMoniker": "negocio\\CategoriaNegocio.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\CategoriaNegocio.cs",
+              "RelativeToolTip": "negocio\\CategoriaNegocio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T16:04:45.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MarcaNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\MarcaNegocio.cs",
+              "RelativeDocumentMoniker": "negocio\\MarcaNegocio.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\MarcaNegocio.cs",
+              "RelativeToolTip": "negocio\\MarcaNegocio.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T16:04:25.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArticuloNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\ArticuloNegocio.cs",
+              "RelativeDocumentMoniker": "negocio\\ArticuloNegocio.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\ArticuloNegocio.cs",
+              "RelativeToolTip": "negocio\\ArticuloNegocio.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwDoAAADTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:24:58.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManipulacionArticulo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\ManipulacionArticulo.Designer.cs",
+              "RelativeDocumentMoniker": "dominio\\ManipulacionArticulo.Designer.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\ManipulacionArticulo.Designer.cs",
+              "RelativeToolTip": "dominio\\ManipulacionArticulo.Designer.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAjwN0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:42:12.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManipulacionArticulo.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\ManipulacionArticulo.cs",
+              "RelativeDocumentMoniker": "dominio\\ManipulacionArticulo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\ManipulacionArticulo.cs",
+              "RelativeToolTip": "dominio\\ManipulacionArticulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:27:44.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManipulacionArticulo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\ManipulacionArticulo.cs",
+              "RelativeDocumentMoniker": "dominio\\ManipulacionArticulo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\ManipulacionArticulo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "dominio\\ManipulacionArticulo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:27:13.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Program.cs",
+              "RelativeDocumentMoniker": "dominio\\Program.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Program.cs",
+              "RelativeToolTip": "dominio\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:04:36.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Catalogo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Catalogo.Designer.cs",
+              "RelativeDocumentMoniker": "dominio\\Catalogo.Designer.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Catalogo.Designer.cs",
+              "RelativeToolTip": "dominio\\Catalogo.Designer.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAApwL0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:38:21.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\Marca.cs",
+              "RelativeDocumentMoniker": "dominio1\\Marca.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\Marca.cs",
+              "RelativeToolTip": "dominio1\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:57:14.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\Categoria.cs",
+              "RelativeDocumentMoniker": "dominio1\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\Categoria.cs",
+              "RelativeToolTip": "dominio1\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:56:00.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Catalogo.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Catalogo.cs",
+              "RelativeDocumentMoniker": "dominio\\Catalogo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Catalogo.cs",
+              "RelativeToolTip": "dominio\\Catalogo.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwFcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:34:32.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\Articulo.cs",
+              "RelativeDocumentMoniker": "dominio1\\Articulo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio1\\Articulo.cs",
+              "RelativeToolTip": "dominio1\\Articulo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:27:50.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Program.cs",
+              "RelativeDocumentMoniker": "dominio\\Program.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Program.cs",
+              "RelativeToolTip": "dominio\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:25:23.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccesoADatos.cs",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\AccesoADatos.cs",
+              "RelativeDocumentMoniker": "negocio\\AccesoADatos.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\negocio\\AccesoADatos.cs",
+              "RelativeToolTip": "negocio\\AccesoADatos.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:24:43.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Catalogo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Catalogo.cs",
+              "RelativeDocumentMoniker": "dominio\\Catalogo.cs",
+              "ToolTip": "C:\\Users\\Educacion\\Documents\\CURSOS\\C# Nivel 2\\Practicas\\TPFinalNivel2_RomeroEckerdt\\dominio\\Catalogo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "dominio\\Catalogo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:21:47.521Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
